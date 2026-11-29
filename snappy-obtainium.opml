@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Snappy apps — Obtainium sources</title>
+    <dateCreated>2026-11-29T16:53:41Z</dateCreated>
+    <ownerName>SnappyAI Solutions</ownerName>
+    <ownerEmail>snappyaisolutions@gmail.com</ownerEmail>
+    <docs>https://github.com/ImranR98/Obtainium/wiki</docs>
+  </head>
+  <body>
+    <outline text="Snappy private app repositories" title="Snappy private app repositories">
+      <outline text="CalmFocus" title="CalmFocus" type="link" xmlUrl="https://github.com/djgenesis/SnappyCalm-android" htmlUrl="https://github.com/djgenesis/SnappyCalm-android"/>
+      <outline text="ChronoBlock" title="ChronoBlock" type="link" xmlUrl="https://github.com/djgenesis/SnappyChrono-android" htmlUrl="https://github.com/djgenesis/SnappyChrono-android"/>
+      <outline text="ContextSwitch" title="ContextSwitch" type="link" xmlUrl="https://github.com/djgenesis/SnappySwitch-android" htmlUrl="https://github.com/djgenesis/SnappySwitch-android"/>
+      <outline text="Daylight" title="Daylight" type="link" xmlUrl="https://github.com/djgenesis/SnappyDaylight-android" htmlUrl="https://github.com/djgenesis/SnappyDaylight-android"/>
+      <outline text="DecideWell" title="DecideWell" type="link" xmlUrl="https://github.com/djgenesis/SnappyDecide-android" htmlUrl="https://github.com/djgenesis/SnappyDecide-android"/>
+      <outline text="FocusFilter" title="FocusFilter" type="link" xmlUrl="https://github.com/djgenesis/SnappyFilter-android" htmlUrl="https://github.com/djgenesis/SnappyFilter-android"/>
+      <outline text="FreelanceLedger" title="FreelanceLedger" type="link" xmlUrl="https://github.com/djgenesis/SnappyLedger-android" htmlUrl="https://github.com/djgenesis/SnappyLedger-android"/>
+      <outline text="HomeHub" title="HomeHub" type="link" xmlUrl="https://github.com/djgenesis/SnappyHome-android" htmlUrl="https://github.com/djgenesis/SnappyHome-android"/>
+      <outline text="InboxClarity" title="InboxClarity" type="link" xmlUrl="https://github.com/djgenesis/SnappyInbox-android" htmlUrl="https://github.com/djgenesis/SnappyInbox-android"/>
+      <outline text="IntentFeed" title="IntentFeed" type="link" xmlUrl="https://github.com/djgenesis/SnappyFeed-android" htmlUrl="https://github.com/djgenesis/SnappyFeed-android"/>
+      <outline text="IronFocus" title="IronFocus" type="link" xmlUrl="https://github.com/djgenesis/SnappyFocus-android" htmlUrl="https://github.com/djgenesis/SnappyFocus-android"/>
+      <outline text="Keepsake" title="Keepsake" type="link" xmlUrl="https://github.com/djgenesis/SnappyKeepsake-android" htmlUrl="https://github.com/djgenesis/SnappyKeepsake-android"/>
+      <outline text="LifeVault" title="LifeVault" type="link" xmlUrl="https://github.com/djgenesis/SnappyVault-android" htmlUrl="https://github.com/djgenesis/SnappyVault-android"/>
+      <outline text="MeetNotes" title="MeetNotes" type="link" xmlUrl="https://github.com/djgenesis/SnappyMeet-android" htmlUrl="https://github.com/djgenesis/SnappyMeet-android"/>
+      <outline text="MyFirstApp (Snappy Speech)" title="MyFirstApp (Snappy Speech)" type="link" xmlUrl="https://github.com/djgenesis/SnappyTTSSTT-android" htmlUrl="https://github.com/djgenesis/SnappyTTSSTT-android"/>
+      <outline text="OfflinePlanner" title="OfflinePlanner" type="link" xmlUrl="https://github.com/djgenesis/SnappyPlanner-android" htmlUrl="https://github.com/djgenesis/SnappyPlanner-android"/>
+      <outline text="RepurposeKit" title="RepurposeKit" type="link" xmlUrl="https://github.com/djgenesis/SnappyRepurpose-android" htmlUrl="https://github.com/djgenesis/SnappyRepurpose-android"/>
+      <outline text="SeamSync" title="SeamSync" type="link" xmlUrl="https://github.com/djgenesis/SnappySync-android" htmlUrl="https://github.com/djgenesis/SnappySync-android"/>
+      <outline text="SnapCapture" title="SnapCapture" type="link" xmlUrl="https://github.com/djgenesis/SnappyCapture-android" htmlUrl="https://github.com/djgenesis/SnappyCapture-android"/>
+      <outline text="SnappyAI" title="SnappyAI" type="link" xmlUrl="https://github.com/djgenesis/SnappyAI-android" htmlUrl="https://github.com/djgenesis/SnappyAI-android"/>
+      <outline text="SnappyPDF" title="SnappyPDF" type="link" xmlUrl="https://github.com/djgenesis/SnappyPDF-android" htmlUrl="https://github.com/djgenesis/SnappyPDF-android"/>
+      <outline text="SubTrack" title="SubTrack" type="link" xmlUrl="https://github.com/djgenesis/SnappyTrack-android" htmlUrl="https://github.com/djgenesis/SnappyTrack-android"/>
+      <outline text="TimeTrace" title="TimeTrace" type="link" xmlUrl="https://github.com/djgenesis/SnappyTrace-android" htmlUrl="https://github.com/djgenesis/SnappyTrace-android"/>
+    </outline>
+  </body>
+</opml>
