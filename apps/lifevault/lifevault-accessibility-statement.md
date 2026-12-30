@@ -13,7 +13,7 @@ SnappyAI Solutions wants LifeVault to be usable by as many people as possible. W
 - **Touch and input:** interactive targets are at least 48 × 48 dp with at least 8 dp spacing; keyboard and switch access are supported where the platform allows.
 - **Contrast and colour:** text contrast is at least 4.5:1 and non-text contrast at least 3:1; dynamic colour is supported with accessible fallback palettes.
 - **Motion:** spring-based motion respects the system reduced-motion setting; non-animated fallbacks are provided.
-- **Language:** English and Greek are supported throughout, including store listing text and settings.
+- **Language:** LifeVault is provided in English, including store listing text, settings and support.
 
 ## Known limitations
 

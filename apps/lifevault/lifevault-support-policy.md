@@ -8,7 +8,7 @@ Email **snappyaisolutions@gmail.com** with the app name (LifeVault) in the subje
 
 ## Response targets
 
-We aim to acknowledge new requests within **72 hours** and provide a substantive response within **5 business days**. Complex issues may take longer; we will tell you if so. Support is provided on a best-effort basis in English and Greek.
+We aim to acknowledge new requests within **72 hours** and provide a substantive response within **5 business days**. Complex issues may take longer; we will tell you if so. Support is provided on a best-effort basis in English.
 
 ## What we can help with
 
